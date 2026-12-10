@@ -28,6 +28,8 @@ I'm a student interested in building practical software solutions and exploring 
 
 ## Featured projects
 
+- **[LocalDoc AI — PDF Chatbot](https://github.com/Lohith483735/ai-document-chatbot)** — Local RAG document Q&A using Python, Streamlit, Ollama, FAISS and open-weight models (prototype; local inference testing pending).
+
 - [Cozy Reminder](https://github.com/Lohith483735/cozy-reminder)
 - [Indian Songs MP3](https://github.com/Lohith483735/Indian-songs-mp3)
 
