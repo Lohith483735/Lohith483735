@@ -28,6 +28,8 @@ I'm a student interested in building practical software solutions and exploring 
 
 ## Featured projects
 
+- **[EmployeeHub — Employee Management System](https://github.com/Lohith483735/employee-management-system)** — Java Spring Boot full-stack application with an admin dashboard, employee CRUD, search, Spring Security, REST APIs, H2/MySQL persistence and JUnit integration tests (prototype; build and runtime testing pending).
+
 - **[LocalDoc AI — PDF Chatbot](https://github.com/Lohith483735/ai-document-chatbot)** — Local RAG document Q&A using Python, Streamlit, Ollama, FAISS and open-weight models (prototype; local inference testing pending).
 
 
