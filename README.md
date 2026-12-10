@@ -1,0 +1,57 @@
+<div align="center">
+
+# Hi, I'm Lohith 👋
+
+### Aspiring Software Engineer | Python • Java • AI & ML
+
+![Open to Work](https://img.shields.io/badge/Open_to-Internships_%26_Entry_Level_Roles-238636?style=for-the-badge)
+
+</div>
+
+## About me
+
+I'm a student interested in building practical software solutions and exploring artificial intelligence. I'm developing my skills in programming, web development, databases, machine learning and generative AI.
+
+- Interested in software engineering internships and entry-level roles.
+- Focused on strengthening problem-solving and software development fundamentals.
+- Exploring AI-powered applications and collaborative projects.
+
+## Technical skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Databases](https://img.shields.io/badge/Databases-336791?style=for-the-badge)
+![AI%2FML](https://img.shields.io/badge/AI%2FML-7B42BC?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-00897B?style=for-the-badge)
+
+## Featured projects
+
+- [Cozy Reminder](https://github.com/Lohith483735/cozy-reminder)
+- [Indian Songs MP3](https://github.com/Lohith483735/Indian-songs-mp3)
+
+## Learning and interests
+
+- Data structures and algorithms
+- Object-oriented programming and software engineering
+- Database management
+- Machine learning and generative AI applications
+
+## GitHub activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lohith483735&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lohith483735&layout=compact&theme=tokyonight)
+
+[View my repositories](https://github.com/Lohith483735?tab=repositories)
+
+---
+
+<div align="center">
+
+**Learn. Build. Innovate.**
+
+Open to internships, entry-level software engineering roles and collaboration.
+
+</div>
