@@ -32,7 +32,7 @@ I'm a student interested in building practical software solutions and exploring 
 
 - **[ResumeIQ — AI Résumé Analyzer](https://github.com/Lohith483735/ai-resume-analyzer)** — Python, Streamlit, PDF extraction, explainable skill matching and local Ollama feedback. Core workflow verified locally; five unit tests passed. AI suggestions require human verification.
 
-- **[LocalDoc AI — PDF Chatbot](https://github.com/Lohith483735/ai-document-chatbot)** — Local RAG document Q&A using Python, Streamlit, Ollama, FAISS and open-weight models (prototype; local inference testing pending).
+- **[LocalDoc AI — PDF Chatbot](https://github.com/Lohith483735/ai-document-chatbot)** — Local RAG document Q&A using Python, Streamlit, Ollama, FAISS and open-weight models (local inference and automated tests passed on Windows, author-confirmed).
 
 
 ## Learning and interests
