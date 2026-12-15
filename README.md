@@ -4,7 +4,7 @@
 
 ### Aspiring Software Engineer | Python • Java • AI & ML
 
-![Open to Work](https://img.shields.io/badge/Open_to-Internships_%26_Entry_Level_Roles-238636?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open_to-Full_Time_Jobs_%26_Internships-238636?style=for-the-badge)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 I'm a student interested in building practical software solutions and exploring artificial intelligence. I'm developing my skills in programming, web development, databases, machine learning and generative AI.
 
-- Interested in software engineering internships and entry-level roles.
+- Open to full-time software engineering, Python development, AI/ML and entry-level developer roles, as well as internships.
 - Focused on strengthening problem-solving and software development fundamentals.
 - Exploring AI-powered applications and collaborative projects.
 
@@ -56,6 +56,6 @@ I'm a student interested in building practical software solutions and exploring 
 
 **Learn. Build. Innovate.**
 
-Open to internships, entry-level software engineering roles and collaboration.
+Open to full-time software engineering jobs, entry-level developer roles, internships and collaboration.
 
 </div>
