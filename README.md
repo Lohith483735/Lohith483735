@@ -28,6 +28,8 @@ I'm a student interested in building practical software solutions and exploring 
 
 ## Featured projects
 
+- **[FinanceFlow — Personal Finance Tracker](https://github.com/Lohith483735/personal-finance-tracker)** — Python, Flask, SQLite and Chart.js dashboard with transaction CRUD, monthly budgets, expense analytics and CSV export. Core workflow verified on Windows; six automated tests passed.
+
 - **[ResumeIQ — AI Résumé Analyzer](https://github.com/Lohith483735/ai-resume-analyzer)** — Python, Streamlit, PDF extraction, explainable skill matching and local Ollama feedback. Core workflow verified locally; five unit tests passed. AI suggestions require human verification.
 
 - **[EmployeeHub — Employee Management System](https://github.com/Lohith483735/employee-management-system)** — Java Spring Boot full-stack application with an admin dashboard, employee CRUD, search, Spring Security, REST APIs, H2/MySQL persistence and JUnit integration tests (four automated tests passed; browser login issue under investigation).
